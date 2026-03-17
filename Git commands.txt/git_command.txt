@@ -1,0 +1,8 @@
+command for initialising git:
+git init  
+command for checking status of untracked files
+git status 
+command for adding all untracked files to staging area
+git add -A 
+command for adding all staged files to local repository
+git commit -m "commit message" 
