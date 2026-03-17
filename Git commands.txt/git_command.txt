@@ -12,3 +12,5 @@ command for updating changes in LR to remote repository
 git push
 command for updating changes in RR to LWS
 git pull
+command for fetching changes made in the file,helps to log files
+git log
